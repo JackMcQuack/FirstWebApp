@@ -4,6 +4,25 @@
         <title>Jack's WebApp</title>
     </head>
     <body>
-        <p>Hello, this is Jack's WebApp</p>
+        <h2>Jack's Web App</h2>
+        <p>This is a super awesome Web App created to help me learn HTML, CSS, and JavaScript. To begin, here are some elements with ids:</p>
+        <ol>
+            <li>Web App creator:</li>
+            <ul>
+                <li id = "creator-el">Jack McHugh</li>
+            </ul>
+            <li>The current time:</li>
+            <ul>
+                <li id = "current-time-el">11:58</li>
+            </ul>
+            <li>Likes:</li>
+            <ul>
+                <li id = "like-count-el">0</li>
+            </ul>
+        </ol>
+        <button id="like-btn" onclick="addLike()">Like this Web App!</button>
+        <button id="save-state-btn" onclick="saveState()">Save the current state.</button>
+        <p id = "like-history-el">Like history: </p>
+        <script src="index.js"></script>
     </body>
 </html>
