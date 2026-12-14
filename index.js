@@ -16,4 +16,6 @@ function saveState() {
     console.log("This Web App currently has " + likeCount.innerText + " likes!")
 
     likeHistory.textContent += likeCount.innerText + " - "
+    likes = 0
+    likeCount.innerText = 0
 }
